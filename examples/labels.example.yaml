@@ -1,0 +1,16 @@
+# Example label file for REAL data (use absolute paths on your machine or HPC).
+#
+# Rules:
+#   - One folder per sequence; only .jpg / .jpeg / .png in that folder (no subfolders).
+#   - Frames are ordered by natural sort (e.g. frame_002 before frame_010).
+#   - Indices are 0-based; each [start, end] is inclusive — those frames are "inside" (1), others "outside" (0).
+#   - For a runnable synthetic demo, see demo/labels.demo.yaml and scripts/create_demo_data.py.
+
+sequences:
+  - path: /abs/path/to/sequence_folder_a
+    inside_chunks:
+      - [0, 120]
+      - [400, 900]
+  - path: /abs/path/to/sequence_folder_b
+    inside_chunks:
+      - [50, 200]

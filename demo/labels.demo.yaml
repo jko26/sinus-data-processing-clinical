@@ -1,0 +1,19 @@
+# Demo training file — pairs with synthetic frames from `scripts/create_demo_data.py`.
+#
+# Paths are relative to the repository root. Run train/infer after:
+#   cd sinus-data-processing-clinical
+#
+# Index rules:
+#   - Frames are 0-based: first image is index 0.
+#   - Each [start, end] is inclusive on both ends.
+#   - Any index listed in inside_chunks is label 1 (inside); all others 0 (outside).
+
+sequences:
+  - path: demo/synthetic/seq_a
+    inside_chunks:
+      - [10, 35]
+      - [60, 85]
+  - path: demo/synthetic/seq_b
+    inside_chunks:
+      - [15, 45]
+      - [70, 90]

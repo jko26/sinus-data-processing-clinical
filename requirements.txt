@@ -1,0 +1,9 @@
+# Install PyTorch with CUDA from https://pytorch.org/get-started/locally/ if needed, then:
+#   pip install -r requirements.txt
+torch>=2.1.0
+torchvision>=0.16.0
+PyYAML>=6.0
+numpy>=1.24.0
+Pillow>=10.0.0
+tqdm>=4.66.0
+natsort>=8.4.0
